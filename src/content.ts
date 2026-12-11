@@ -363,7 +363,7 @@ const content: Content = {
   projects: [
     {
       name: "Jangal - The Family Forest",
-      url: "https://jangal-family-forest.vercel.app/",
+      url: "https://www.jangaltree.com/",
       repo: "https://github.com/amishpr/jangal-family-forest",
       image: "/images/jangal.webp",
       featured: true,
